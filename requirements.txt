@@ -1,0 +1,26 @@
+# Web Framework
+fastapi
+uvicorn[standard]
+python-dotenv
+python-multipart
+
+# Data Handling & Scientific Computing
+pandas
+numpy
+scikit-learn
+
+# Vector Search for RAG (CPU version)
+# For GPU support, install faiss-gpu instead if you have a compatible NVIDIA GPU
+faiss-cpu
+
+# NLP & Embeddings for RAG
+sentence-transformers
+
+# External API Clients
+google-generativeai
+earthengine-api
+requests
+deep-translator
+
+# Geospatial
+shapely
